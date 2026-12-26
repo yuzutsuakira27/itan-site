@@ -877,6 +877,62 @@ summary {
     text-decoration: underline;
 }
 
+/* ページトップボタン */
+
+.page-top {
+    position: fixed;
+    right: 24px;
+    bottom: 24px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+
+    background-color: var(--card-color);
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+
+    text-decoration: none;
+    font-size: 24px;
+
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    z-index: 100;
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    transition: opacity 0.3s ease, visibility 0.3s ease;
+}
+
+.page-top.is-visible {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+}
+
+.page-top:hover,
+.page-top:focus-visible {
+    background-color: var(--hover-color);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+    .page-top {
+        transition: none;
+    }
+}
+
 @media (max-width: 600px) {
     .site-header {
         flex-direction: column;
@@ -983,5 +1039,10 @@ summary {
 
     #theme-toggle {
         align-self: center;
+    }
+
+    .page-top {
+        right: 12px;
+        bottom: 12px;
     }
 }
