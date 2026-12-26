@@ -456,10 +456,10 @@ summary {
     margin: 0 auto;
 }
 
-.novel-text{
+.novel-text {
     line-height: 1.9;
     font-family: serif;
-    font-size: 18px;
+    font-size: 1rem;
 }
 
 .novel-text p {
@@ -474,6 +474,46 @@ summary {
 
 .novel-text .section-break {
     margin-top: 1.9em;
+}
+
+/* 小説の文字サイズ */
+
+.novel-text[data-font-size="small"] p {
+    font-size: 0.9rem;
+}
+
+.novel-text[data-font-size="medium"] p {
+    font-size: 1rem;
+}
+
+.novel-text[data-font-size="large"] p {
+    font-size: 1.2rem;
+}
+
+/* 切り替えボタン */
+
+.font-controls {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 24px 0;
+}
+
+.font-controls button {
+    cursor: pointer;
+    padding: 6px 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    background: var(--card-color);
+    color: var(--text-color);
+    font: inherit;
+}
+
+.font-controls button[aria-pressed="true"] {
+    background: var(--hover-color);
+    font-weight: bold;
 }
 
 .novel-figure {
