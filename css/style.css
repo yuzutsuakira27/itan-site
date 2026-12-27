@@ -1,3 +1,6 @@
+/* ==================================================
+   01. カラーパレット（昼モード・夜モード）
+   ================================================== */
 /* 昼モード */
 :root {
     --bg-color: #f2ebdc;
@@ -34,6 +37,9 @@
     --toggle-bg-color: #352f42;
 }
 
+/* ==================================================
+   02. 共通の基本スタイル
+   ================================================== */
 body {
     background-color: var(--bg-color);
     color: var(--text-color);
@@ -45,6 +51,9 @@ main {
     padding: 30px;
 }
 
+/* ==================================================
+   03. ヘッダー・ナビゲーション・テーマ切り替え
+   ================================================== */
 .site-header {
     background-color: var(--card-color);
     display: flex;
@@ -122,6 +131,9 @@ main {
     object-fit: contain;
 }
 
+/* ==================================================
+   04. フッター
+   ================================================== */
 .site-footer {
     background-color: var(--card-color);
     text-align: center;
@@ -160,6 +172,9 @@ main {
     color: var(--muted-color);
 }
 
+/* ==================================================
+   05. 見出し・段落の共通スタイル
+   ================================================== */
 h1 {
     color: var(--text-color);
     text-align: center;
@@ -178,6 +193,9 @@ p {
     text-align: center;
 }
 
+/* ==================================================
+   06. トップページ：バナー・作品紹介・更新情報
+   ================================================== */
 .hero {
     max-width: 1100px;
     margin: 20px auto 40px;
@@ -212,15 +230,20 @@ p span{
     display: inline-block;
 }
 
-.about {
+/* 共通のカード装飾 */
+
+.about, 
+.updates {
     box-sizing: border-box;
     max-width: 800px;
-    padding: 30px;
     margin: 50px auto;
+    padding: 30px;
     background-color: var(--card-color);
     border: 1px solid var(--border-color);
     border-radius: 8px;
 }
+
+/* 紹介欄 */
 
 .about h2 {
     display: flex;
@@ -252,6 +275,8 @@ p span{
     margin: 0 0 16px;
 }
 
+/* 第一章から読むボタン */
+
 .start-link {
     display: block;
     width: fit-content;
@@ -267,15 +292,7 @@ p span{
     background-color: var(--accent-hover-color);
 }
 
-.updates {
-    box-sizing: border-box;
-    max-width: 800px;
-    margin: 40px auto;
-    padding: 30px;
-    background-color: var(--card-color);
-    border: 1px solid var(--border-color);
-    border-radius: 8px;
-}
+/* 更新情報 */
 
 .updates h2 {
     margin-top: 0;
@@ -326,6 +343,9 @@ p span{
     text-decoration: underline;
 }
 
+/* ==================================================
+   07. 更新履歴ページ
+   ================================================== */
 .history {
     max-width: 800px;
     margin: 40px auto;
@@ -360,6 +380,10 @@ p span{
     padding-bottom: 16px;
     border-bottom: 1px solid var(--muted-border-color);
 }
+
+/* ==================================================
+   08. 共通メニューカード
+   ================================================== */
 
 .menu {
     max-width: 800px;
@@ -408,13 +432,18 @@ p span{
     margin: 30px auto;
 }
 
+/* ==================================================
+   09. 物語の目次
+   ================================================== */
+
 .story-list {
     max-width: 500px;
     margin: 0 auto;
     padding: 20px;
 }
 
-.story-list details {
+.story-list details, 
+.interlude-link {
     background-color: var(--card-color);
     border: 1px solid var(--border-color);
     border-radius: 8px;
@@ -428,37 +457,7 @@ summary {
     font-weight: bold;
 }
 
-.chapter-list a {
-    display: block;
-    padding: 15px 10px;
-    margin: 0;
-    color: var(--text-color);
-    border-bottom: 1px solid var(--border-color);
-    text-decoration: none;
-}
-
-.chapter-list a:last-child {
-    border-bottom: none;
-}
-
-.chapter-list a:hover{
-    background-color: var(--hover-color);
-}
-
-.interlude-link {
-    background-color: var(--card-color);
-    border: 1px solid var(--border-color);
-    border-radius: 8px;
-    padding: 15px;
-    margin-bottom: 10px;
-}
-
-.interlude-link h2 {
-    font-size: 16px;
-    color: var(--text-color);
-    margin: 0 0 10px;
-}
-
+.chapter-list a, 
 .interlude-link a {
     display: block;
     padding: 15px 10px;
@@ -468,14 +467,26 @@ summary {
     text-decoration: none;
 }
 
+.chapter-list a:last-child, 
 .interlude-link a:last-child {
     border-bottom: none;
 }
 
+.chapter-list a:hover, 
 .interlude-link a:hover {
     background-color: var(--hover-color);
 }
 
+.interlude-link h2 {
+    font-size: 16px;
+    color: var(--text-color);
+    margin: 0 0 10px;
+}
+
+
+/* ==================================================
+   10. しおり：続きから読む
+   ================================================== */
 .resume-reading {
     box-sizing: border-box;
     width: min(100%, 500px);
@@ -504,6 +515,9 @@ summary {
     text-underline-offset: 3px;
 }
 
+/* ==================================================
+   11. 小説本文・文字サイズ切り替え・しおりボタン
+   ================================================== */
 .novel {
     max-width: 700px;
     margin: 0 auto;
@@ -604,6 +618,9 @@ summary {
     border-radius: 8px;
 }
 
+/* ==================================================
+   12. 小説・漫画の前後ナビゲーション
+   ================================================== */
 .novel-nav,
 .comic-nav {
     display: grid;
@@ -655,6 +672,10 @@ summary {
     background-color: var(--button-hover-color);
 }
 
+/* ==================================================
+   13. パンくずリスト
+   ================================================== */
+
 .breadcrumb {
     max-width: 700px;
     margin: 20px auto;
@@ -689,6 +710,10 @@ summary {
     margin-right: 8px;
     color: var(--muted-color);
 }
+
+/* ==================================================
+   14. 人物記録
+   ================================================== */
 
 .profile {
     max-width: 800px;
@@ -756,6 +781,10 @@ summary {
     outline-offset: 3px;
 }
 
+/* ==================================================
+   15. インタビュー
+   ================================================== */
+
 .interview {
     max-width: 900px;
     margin: 40px auto;
@@ -782,6 +811,10 @@ summary {
     margin: 0;
     line-height: 1.8;
 }
+
+/* ==================================================
+   16. 図版室・漫画
+   ================================================== */
 
 .gallery-list {
     display: grid;
@@ -875,6 +908,10 @@ summary {
     outline-offset: 4px;
 }
 
+/* ==================================================
+   17. 研究資料室（準備中）
+   ================================================== */
+
 .archive-preparing {
     box-sizing: border-box;
     max-width: 800px;
@@ -932,6 +969,10 @@ summary {
     background-color: var(--button-hover-color);
 }
 
+/* ==================================================
+   18. 研究所の片隅から
+   ================================================== */
+
 .fragments {
     max-width: 800px;
     margin: 40px auto;
@@ -973,6 +1014,10 @@ summary {
     margin: 0 0 8px;
 }
 
+/* ==================================================
+   19. トップページの隠し扉
+   ================================================== */
+
 .secret-link {
     margin: 40px 0 20px;
     text-align: right;
@@ -992,6 +1037,10 @@ summary {
     opacity: 1;
     text-decoration: underline;
 }
+
+/* ==================================================
+   20. ページトップボタン・スクロール
+   ================================================== */
 
 /* ページトップボタン */
 
@@ -1040,9 +1089,17 @@ html {
     scroll-behavior: smooth;
 }
 
+/* ==================================================
+   21. リンク集
+   ================================================== */
+
 .links-grid {
     grid-template-columns: 1fr;
 }
+
+/* ==================================================
+   22. 動きの軽減設定
+   ================================================== */
 
 @media (prefers-reduced-motion: reduce) {
     html {
@@ -1052,6 +1109,10 @@ html {
         transition: none;
     }
 }
+
+/* ==================================================
+   23. スマートフォン向け調整
+   ================================================== */
 
 @media (max-width: 600px) {
     .site-header {
@@ -1105,10 +1166,6 @@ html {
 
     .novel-text {
         line-height: 1.8;
-    }
-
-    .novel-text p {
-        font-size: 16px;
     }
 
     .profile-item {
