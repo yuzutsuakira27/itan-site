@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>魔法学入門｜異端なふたりの魔法研究録</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="icon" type="image/png" href="../images/favicon-diamond.png">
+
+</head>
+<body id="top">
+    <header class="site-header">
+        <a href="../index.html" class="site-title">
+            異端なふたりの魔法研究録
+        </a>
+        <nav class="header-nav" aria-label="メインナビゲーション">
+
+            <details class="dropdown">
+                <summary>物語</summary>
+
+                <div class="dropdown-menu">
+                    <a href="../stories/index.html">目次</a>
+                    <a href="../stories/index.html#chapter01">第一章</a>
+                    <a href="../stories/index.html#interlude01">幕間</a>
+                    <a href="../stories/index.html#chapter02">第二章</a>
+                </div>
+            </details>
+
+            <a href="../characters/index.html">人物記録</a>
+            <a href="../archives/index.html">研究資料</a>
+            <a href="../gallery/index.html">図版室</a>
+        </nav>
+        <button id="theme-toggle" type="button" aria-label="夜モードへ">
+            <img
+                id="theme-icon"
+                src="../images/moon.png"
+                data-sun="../images/sun.png"
+                data-moon="../images/moon.png"
+                alt="">
+        </button>
+    </header>
+
+    <main>
+        <nav class="breadcrumb" aria-label="パンくずリスト">
+            <ol>
+                <li><a href="../index.html">トップ</a></li>
+                <li><a href="index.html">研究資料</a></li>
+                <li aria-current="page">魔法学入門</li>
+            </ol>
+        </nav>
+        <div class="font-controls" role="group" aria-label="本文の文字サイズ">
+            <span>文字サイズ</span>
+
+            <button type="button" data-font-size="small">小</button>
+            <button type="button" data-font-size="medium">中</button>
+            <button type="button" data-font-size="large">大</button>
+        </div>
+
+        <article class="novel textbook">
+            <h1>魔法学入門</h1>
+
+            <div class="novel-text textbook-text">
+                <h2>第一章　魔力と魔法の基礎</h2>
+
+                <section>
+                    <h3>第一節　魔力とは</h3>
+                    <p>魔力とは、この世界に存在するエネルギーの一形態である。自然界のあらゆるところに存在し、また、我々の体内を循環している。</p>
+                    <p>魔力は、運動エネルギー、化学エネルギー、電気エネルギー、熱エネルギーなど、他の形態のエネルギーとの相互変換が可能である。ただし、変換には生体や魔法具など、媒介となるものが必要である。</p>
+                    <p>ある物質あるいは生体が有する魔力の総量のことを魔力量といい、その単位にはMa（マナ）を用いる。また、単位体積あたりの魔力量を魔力濃度といい、単位にはMa/m<sup>3</sup>を用いる。</p>
+                </section>
+
+                <section>
+                    <h3>第二節　魔力の物理的性質</h3>
+                    <p>物質はその中に魔力を保持する。土壌や水、鉱物等においても魔力は保持されている。生体内についても同様である。</p>
+                    <p>しかし、魔力は自然に発散する。魔力は、魔力濃度の高い領域から、魔力濃度の低い領域へ拡散する性質を持つ。</p>
+                    <p>内部の魔力濃度が外部の魔力濃度よりも高い場合、自然発散速度はその濃度差に比例する。</p>
+                    <p>魔力の自然発散速度は、以下の数式で表される。</p>
+
+                    <div class="textbook-formula">
+                        <math xmlns="http://www.w3.org/1998/Math/MathML" display="block">
+                            <mi>D</mi>
+                            <mo>=</mo>
+                            <mrow>
+                                <mo fence="true" stretchy="true">{</mo>
+                                <mtable columnspacing="1em" rowspacing="0.5em">
+                                <mtr>
+                                        <mtd>
+                                            <mi>k</mi>
+                                            <mo>(</mo>
+                                            <msub><mi>C</mi><mi>in</mi></msub>
+                                            <mo>−</mo>
+                                            <msub><mi>C</mi><mi>out</mi></msub>
+                                            <mo>)</mo>
+                                        </mtd>
+                                        <mtd>
+                                            <mo>(</mo>
+                                            <msub><mi>C</mi><mi>in</mi></msub>
+                                            <mo>&gt;</mo>
+                                            <msub><mi>C</mi><mi>out</mi></msub>
+                                            <mo>)</mo>
+                                        </mtd>
+                                    </mtr>
+                                    <mtr>
+                                        <mtd><mn>0</mn></mtd>
+                                        <mtd>
+                                            <mo>(</mo>
+                                            <msub><mi>C</mi><mi>in</mi></msub>
+                                            <mo>≤</mo>
+                                            <msub><mi>C</mi><mi>out</mi></msub>
+                                            <mo>)</mo>
+                                        </mtd>
+                                    </mtr>
+                                </mtable>
+                            </mrow>
+                        </math>
+                    </div>
+
+                    <dl class="formula-terms">
+                        <dt>D</dt>
+                        <dd>魔力の自然発散速度</dd>
+
+                        <dt>k</dt>
+                        <dd>リュエウェ係数</dd>
+
+                        <dt>C<sub>in</sub></dt>
+                        <dd>内の魔力濃度</dd>
+
+                        <dt>C<sub>out</sub></dt>
+                        <dd>外の魔力濃度</dd>
+                    </dl>
+                    <p>ここでいう「リュエウェ係数」とは、魔力の自然発散のしやすさを表す係数である。物質により異なり、生体の場合は個体差が生じる。この法則を見出したアルヴァス・リュエウェにちなんで名付けられた。</p>
+                    <br>
+                    <p>魔力量は、魔力測定器によって測定が可能である。</p>
+                    <p>測定器内の魔法石と測定対象の魔力が反応することで測定される。周囲との魔力に関する物性の違いを利用し、測定対象を識別する。なお、測定に際して魔力は消費されない。</p>
+                </section>
+
+                <section>
+                    <h3>第三節　生体と魔力</h3>
+                    <p>一般に、生体内においては、魔力は常に生成されている。魔力充満時の生成速度は自然発散速度と等しく、魔力の減少時には生成速度が自然発散速度を上回る。よって、休息によって魔力を回復することができる。</p>
+                    <p>魔力は生体内を物理的経路を経ずに循環している。人体においては、身体の特定の部位に魔力を集中させることや、意識的に魔力の分布を変化させることが可能である。</p>
+                    <br>
+                    <p>魔力は生命活動と独立している。枯渇しても魔法の使用が不可となるのみであり、身体的な疲労や苦痛は伴わないとされている。</p>
+                    <p>休息のほか、食事によって魔力を回復することも可能である。ただし、魔力保有上限を超えた摂取をした場合、余剰分は発散される。</p>
+                    <br>
+                    <p>魔力保有上限とは、生体が保持することのできる最大の魔力量である。先天的な個体差があるが、基礎魔力訓練を実施することで増量が可能である。</p>
+                    <p>基礎魔力訓練とは、一般的に、魔力の枯渇と回復を繰り返す訓練のことである。</p>
+                </section>
+                                
+                <section>
+                    <h3>第四節　魔力の知覚</h3>
+                    <p>体内の魔力の流れは知覚が可能である。これを意識し、制御することで、第三節で述べた通り、身体の特定の部位に集中させることなどが可能となる。</p>
+                    <p>魔力の減少及び枯渇は、喉の渇きのように知覚することができる。また、残存魔力量から、特定の魔法の行使が可能か否か、あるいは何回行使できるかを、経験知により推定することが可能である。</p>
+                    <br>
+                    <p>体内の魔力の知覚精度は、訓練により向上する。</p>
+                </section>
+
+                <section>
+                    <h3>第五節　魔法とは</h3>
+                    <p>魔法とは、魔力を用いて物質・エネルギー・現象・状態などに干渉する技術である。</p>
+                    <p>魔法は、魔力を介したエネルギーの変換を基礎とする。精神の集中と、意識による魔力の制御によって、魔法の発動が可能となる。</p>
+                    <p>魔法の基本原理の分類については諸説あるが、本書では魔法五原理説に基づき、以下の五つに分類する。</p>
+                    <ul>
+                        <li>増幅：魔力を対象が既に有するエネルギーへ変換し、その量を増加させる。</li>
+                        <li>減衰：対象のエネルギーを魔力へ変換し、その量を減少させる。</li>
+                        <li>操作：魔力を対象に作用するエネルギーへ変換し、対象の状態や動きを変化させる。</li>
+                        <li>創造：魔力を、その場に存在しない物質やエネルギーに変換する。</li>
+                        <li>変換：対象となる物質やエネルギーを、別の形態へと変換する。</li>
+                    </ul>
+                    <p>なお、創造を変換の一種とみなす魔法四原理説も存在する。</p>
+                    <br>
+                    <p>いずれの原理に基づく魔法においても、干渉するという行為そのものに魔力を消費する。干渉に消費された魔力は、自然界へ放出される。</p>
+                    <p>減衰によって取り除かれたエネルギーは魔力に変換され、その一部は術者へ吸収される。吸収されなかった魔力は自然界へ放出される。ただし、干渉に必要な魔力量は回収される魔力量を上回るため、術者の魔力保有量は差し引きで減少する。</p>
+                </section>
+                
+                <section>
+                    <h3>第六節　魔力の譲渡</h3>
+                    <p>生体間において魔力の移動が起きることがある。代表的な例が、菌根菌による植物への魔力の譲渡である。</p>
+                    <p>人体や動物においても可能である。人間が意図的に魔力を譲渡する場合には、譲渡対象への接触と、魔力を移動させる意識が必要である。</p>
+                    <p>緊急時の魔力補給や研究、教育等で用いられるが、原則として本人の同意が必要となる。</p>
+                </section>
+ 
+            </div>
+
+            <nav class="novel-nav" aria-label="話の移動">
+                <a href="index.html" class="nav-index">本棚へ戻る</a>
+
+            </nav>
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <nav aria-label="フッターナビゲーション">
+            <ul class="footer-nav">
+                <li><a href="../index.html">トップ</a></li>
+                <li><a href="../link.html">リンク集</a></li>
+            </ul>
+        </nav>
+        <p>© 2026 夕星 晃</p>
+    </footer>
+
+<a href="#top" class="page-top" aria-label="ページの先頭へ戻る">
+    ↑
+</a>
+<script src="../js/theme.js"></script>
+<script src="../js/pagetop.js"></script>
+<script src="../js/fontsize.js"></script>
+<script src="../js/bookmark.js"></script>
+</body>
+</html>
