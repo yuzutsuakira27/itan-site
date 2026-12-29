@@ -190,7 +190,6 @@ h2 {
 
 p {
     font-size: 18px;
-    text-align: center;
 }
 
 /* ==================================================
@@ -435,6 +434,9 @@ p span{
 /* ==================================================
    09. 物語の目次
    ================================================== */
+.story-intro {
+    text-align: center;
+}
 
 .story-list {
     max-width: 500px;
@@ -554,6 +556,18 @@ summary {
 }
 
 .novel-text[data-font-size="large"] p {
+    font-size: 1.2rem;
+}
+
+.novel-text[data-font-size="small"] li {
+    font-size: 0.9rem;
+}
+
+.novel-text[data-font-size="medium"] li {
+    font-size: 1rem;
+}
+
+.novel-text[data-font-size="large"] li {
     font-size: 1.2rem;
 }
 
@@ -815,6 +829,9 @@ summary {
 /* ==================================================
    16. 図版室・漫画
    ================================================== */
+.gallery-intro {
+    text-align: center;
+}
 
 .gallery-list {
     display: grid;
@@ -909,64 +926,137 @@ summary {
 }
 
 /* ==================================================
-   17. 研究資料室（準備中）
+   17. 研究資料室
    ================================================== */
-
-.archive-preparing {
-    box-sizing: border-box;
-    max-width: 800px;
-    margin: 30px auto;
-    padding: 40px;
-    background-color: var(--card-color);
-    border: 1px solid var(--border-color);
-    border-radius: 8px;
+.archive-intro {
     text-align: center;
 }
 
-.archive-label {
-    color: var(--muted-color);
-    font-size: 12px;
-    letter-spacing: 0.15em;
+.archive-contents {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
 }
 
-.archive-preparing h1 {
+/* 書庫ごとの区画 */
+.archive-category {
     margin-bottom: 40px;
 }
 
-.archive-message h2 {
-    margin-bottom: 24px;
+.archive-category h2 {
+    margin-bottom: 20px;
 }
 
-.archive-message p {
+.archive-category > p {
     font-size: 16px;
     line-height: 1.8;
 }
 
-.archive-dialogue {
-    margin-top: 40px;
-    padding-top: 24px;
-    border-top: 1px solid var(--muted-border-color);
+/* 資料一覧 */
+.archive-list {
+    margin: 20px auto;
+    padding: 0;
+    list-style: none;
 }
 
-.archive-dialogue p {
-    color: var(--muted-color);
-    font-size: 14px;
-    line-height: 1.8;
-}
-
-.archive-back {
-    display: inline-block;
-    margin-top: 30px;
-    padding: 12px 24px;
-    color: var(--text-color);
-    background-color: var(--hover-color);
-    border: 1px solid var(--button-border-color);
+/* 資料カード */
+.archive-list li {
+    margin-bottom: 15px;
+    background-color: var(--card-color);
+    border: 1px solid var(--border-color);
     border-radius: 8px;
+}
+
+/* カード全体をリンクにする */
+.archive-list a {
+    display: block;
+    padding: 15px 20px;
+    color: var(--text-color);
     text-decoration: none;
 }
 
-.archive-back:hover {
-    background-color: var(--button-hover-color);
+/* 書名 */
+.archive-list h3 {
+    margin: 0;
+    font-size: 18px;
+}
+
+/* 資料の説明文 */
+.archive-list li p {
+    margin: 8px 0 0;
+    color: var(--muted-color);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* マウス操作 */
+.archive-list li:hover {
+    background-color: var(--hover-color);
+}
+
+/* キーボード操作 */
+.archive-list li:focus-within {
+    outline: 2px solid var(--accent-color);
+    outline-offset: 2px;
+}
+
+/* ==================================================
+   教科書・学術資料
+   ================================================== */
+
+.textbook-text h2 {
+    margin: 40px 0 30px;
+    text-align: center;
+}
+
+.textbook-text h3 {
+    margin: 32px 0 16px;
+    color: var(--heading-color);
+}
+
+/* 数式 */
+.textbook-formula {
+    margin: 24px 0;
+    padding: 20px 12px;
+    overflow-x: auto;
+    text-indent: 0;
+    background-color: var(--card-color);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+}
+
+.textbook-formula math {
+    font-size: 1.2rem;
+    color: var(--text-color);
+}
+
+
+/* 数式の記号説明 */
+.formula-terms {
+    display: grid;
+    grid-template-columns: 70px minmax(0, 1fr);
+    gap: 8px 16px;
+    margin: 20px 0 30px;
+    line-height: 1.8;
+}
+
+/* 記号 */
+.formula-terms dt {
+    font-weight: bold;
+    text-align: right;
+}
+
+/* 説明 */
+.formula-terms dd {
+    margin: 0;
+}
+
+
+/* 箇条書き */
+.textbook-text ul {
+    margin: 16px 0;
+    padding-left: 2em;
+    line-height: 1.8;
 }
 
 /* ==================================================
@@ -1210,8 +1300,8 @@ html {
         grid-column: 1 / -1;
         grid-row: 2;
     }
-    .archive-preparing {
-        padding: 24px 20px;
+    .archive-contents {
+        padding: 8px 0;
     }
 
     #theme-toggle {
