@@ -354,6 +354,7 @@ p span{
     color: var(--muted-color);
     font-size: 12px;
     letter-spacing: 0.15em;
+    text-align: center;
 }
 
 .history h1 {
