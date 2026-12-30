@@ -1031,6 +1031,57 @@ summary {
    教科書・学術資料
    ================================================== */
 
+/* 目次 */
+.textbook-list {
+    max-width: 500px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.textbook-chapter-list {
+    background-color: var(--card-color);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 10px;
+}
+
+.textbook-chapter-list a {
+    display: block;
+    padding: 15px 10px;
+    margin: 0;
+    color: var(--accent-color);
+    font-weight: bold;
+    text-decoration: none;
+    text-underline-offset: 4px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+/* 未公開の章 */
+.textbook-chapter-list p {
+    padding: 10px;
+    margin: 0;
+    color: var(--muted-color);
+    font-size: 14px
+}
+
+/* 最後の区切り線を消す */
+.textbook-chapter-list > :last-child {
+    border-bottom: none;
+}
+
+/* 公開済みの章だけホバー */
+.textbook-chapter-list a:hover,
+.textbook-chapter-list a:focus-visible {
+    background-color: var(--hover-color);
+}
+
+.textbooks-note {
+    color: var(--muted-color);
+    font-size: 10px;
+}
+
+/* 本文 */
 .textbook-text h2 {
     margin: 40px 0 30px;
     text-align: center;
