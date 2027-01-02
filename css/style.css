@@ -370,6 +370,7 @@ p span{
 .history-year {
     box-sizing: border-box;
     padding: 30px;
+    margin-bottom: 20px;
     background-color: var(--card-color);
     border: 1px solid var(--border-color);
     border-radius: 8px;
@@ -554,7 +555,8 @@ summary {
 .novel-text[data-font-size="small"] td,
 .novel-text[data-font-size="small"] math,
 .novel-text[data-font-size="small"] dt,
-.novel-text[data-font-size="small"] dd {
+.novel-text[data-font-size="small"] dd,
+.novel-text[data-font-size="small"] time {
     font-size: 0.9rem;
 }
 
@@ -564,7 +566,8 @@ summary {
 .novel-text[data-font-size="medium"] td,
 .novel-text[data-font-size="medium"] math,
 .novel-text[data-font-size="medium"] dt,
-.novel-text[data-font-size="medium"] dd {
+.novel-text[data-font-size="medium"] dd,
+.novel-text[data-font-size="medium"] time {
     font-size: 1rem;
 }
 
@@ -574,7 +577,8 @@ summary {
 .novel-text[data-font-size="large"] td,
 .novel-text[data-font-size="large"] math,
 .novel-text[data-font-size="large"] dt,
-.novel-text[data-font-size="large"] dd {
+.novel-text[data-font-size="large"] dd,
+.novel-text[data-font-size="large"] time {
     font-size: 1.2rem;
 }
 
@@ -1222,6 +1226,65 @@ summary {
 /* 説明文 */
 .world-event p {
     line-height: 1.8;
+}
+
+/* 年表 */
+.chronology {
+    margin: 0 auto;
+    padding: 20px 24px;
+    background-color: var(--card-color);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+}
+.timeline {
+    list-style: none;
+    margin: 30px 0;
+    padding: 0 0 0 24px;
+    border-left: 2px solid var(--border-color);
+}
+
+.timeline-item {
+    position: relative;
+    padding: 0 0 36px 24px;
+}
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    left: -31px;
+    top: 8px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background-color: var(--accent-color);
+    border: 2px solid var(--card-color);
+}
+
+.timeline-item time {
+    display: block;
+    color: var(--muted-color);
+    font-size: 14px;
+}
+
+.timeline-item:last-child {
+    padding-bottom: 0;
+}
+
+.timeline-item p,
+.timeline-item a {
+    margin: 8px 0 0;
+    font-size: 18px;
+}
+
+.timeline-item a {
+    color: var(--accent-color);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.timeline-item a:hover,
+.timeline-item a:focus-visible {
+    text-decoration: underline;
 }
 /* ==================================================
    18. 研究所の片隅から
